@@ -1,0 +1,16 @@
+{
+  "name": "baltic_amadeus_homework_task",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "big.js": "^7.0.1"
+  }
+}
