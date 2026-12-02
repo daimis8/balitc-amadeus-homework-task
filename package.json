@@ -2,9 +2,9 @@
   "name": "baltic_amadeus_homework_task",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "main.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node ./src/main.js"
   },
   "keywords": [],
   "author": "",
