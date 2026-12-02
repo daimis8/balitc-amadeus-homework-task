@@ -150,5 +150,892 @@
     "volume": 2500,
     "distance": 40,
     "basePrice": 0.92
+  },
+  {
+    "id": "fbaf5334-f307-415b-beb9-8ed19e3f2b9d",
+    "type": " gasoline ",
+    "client": " private ",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "3976bf5e-12cb-4754-bee6-f1446b4ab225",
+    "type": "Diesel",
+    "client": "Exempt",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "44dceb5c-19a5-4da9-b371-35f269e47ad8",
+    "type": "lpg",
+    "client": "\tEXEMPT\n",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "f69c6f3d-116a-4fe0-a982-d7a1de70310c",
+    "type": "GASOLINE",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 999,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "a6b31f46-ea32-4cac-a159-552f99ac62b0",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 1000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "d290477f-af87-4c54-a6d7-369495a61909",
+    "type": "LPG",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 999.99,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "6cbd5a8b-66e6-4de1-bbb3-1d04dbd95159",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 5000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "022cf37d-a076-4e3e-bcce-679c3941fc34",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 5000.01,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "95cce9f6-7be2-4490-b584-8a2e54978f4e",
+    "type": "GASOLINE",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 20000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "03fed61e-49ba-489f-83ad-1a3dcf07dc34",
+    "type": "GASOLINE",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 20000.5,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "aff7d422-fc2f-435a-8c98-e0fe0ab5f1dd",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 150000,
+    "distance": 1250.75,
+    "basePrice": 1.0499
+  },
+  {
+    "id": "b7e43a7d-0049-43c2-9439-6534204b7867",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 0.01,
+    "distance": 0.01,
+    "basePrice": 0.01
+  },
+  {
+    "id": "9cc17a1a-2ba2-4f0e-9654-3517f26a1e73",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 0,
+    "basePrice": 0.9
+  },
+  {
+    "id": "ed002729-958c-4e77-a6ca-177819616551",
+    "type": "DIESEL",
+    "client": "EXEMPT",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0
+  },
+  {
+    "id": "05c119b2-d203-4039-92e9-700dcabd0cd5",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 500,
+    "distance": 0,
+    "basePrice": 0
+  },
+  {
+    "id": "bf56580a-df05-42c0-865a-2101d88d5efd",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 1,
+    "distance": 0,
+    "basePrice": 1.005
+  },
+  {
+    "id": "39f56cf3-9f58-4cc7-b989-15ad7355b32c",
+    "type": "DIESEL",
+    "client": "EXEMPT",
+    "date": "2024-03-10",
+    "volume": 1,
+    "distance": 0,
+    "basePrice": 2.675
+  },
+  {
+    "id": "82abe742-6eb1-46d6-b88e-611e3ff4bbd5",
+    "type": "GASOLINE",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 6200,
+    "distance": 63.7,
+    "basePrice": 0.8775
+  },
+  {
+    "id": "d2cccdce-3eb2-4133-a3de-8ec208902458",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3,
+    "distance": 0.25,
+    "basePrice": 0.335
+  },
+  {
+    "id": "3ef1d05f-fb9c-41ab-9ccb-80ca1c69d543",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 1234.5,
+    "distance": 77.77,
+    "basePrice": 0.8765
+  },
+  {
+    "id": "3d468cf1-21d2-476e-8ca3-a49d6f611a78",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "31/12/2023",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "026f9b56-060b-412e-9cb5-b04ed5523135",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-01-01",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "2c6e0686-b7c7-4edc-a42f-ec0d83487088",
+    "type": "DIESEL",
+    "client": "EXEMPT",
+    "date": "2023-12-31",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "3bd3e13c-3ccf-4a84-a261-5be58d06b8a1",
+    "type": "LPG",
+    "client": "PRIVATE",
+    "date": "01/01/2024",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "33f143c8-b9c5-48de-93f0-feed1436b254",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "29/02/2024",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "6d06e4b3-72b5-4370-a8c3-d2e8d8190a2d",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2020-02-29",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "18fef1f4-200c-4593-a495-7df64642c62c",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2000-02-29",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "e0ef94a0-60c5-4b36-9e1d-43fdfa49818a",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "31/12/2099",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "96f1f637-3e61-4736-9baa-a53c6b6675d4",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "1999-01-01",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "aa11bb22-cc33-4d44-8e55-ff6677889900",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "AA11BB22-CC33-4D44-8E55-FF6677889900",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "not-a-uuid-but-still-an-id",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "7959ac94-2538-424a-8a27-381968b5304f",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9,
+    "note": "extra field should be ignored",
+    "driver": "Jonas"
+  },
+  {
+    "id": "2fd16ba5-2aff-463c-bd39-1b5ae79d1dcf",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-06-20",
+    "volume": 8000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "c39503bf-9a83-4b12-ba84-532c2cef0e50",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-05-01",
+    "volume": 4000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "f27fe6ed-82cf-417d-bdb4-c7d6f45f1089",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-07-15",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": null,
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "38f82b58-490c-4fe6-b511-4cfa41c57d64",
+    "type": null,
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "451c37d4-a3c7-44d1-b1b8-832b12b77013",
+    "type": "DIESEL",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "9ef34a71-352d-45ca-a7b9-fb051282c274",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": null,
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "3d5d1878-5f74-41d9-928a-4d40c88cce47",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "1034abfa-e064-467e-8fad-2f5308e76752",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": null,
+    "basePrice": 0.9
+  },
+  {
+    "id": "5896ff9a-4d1f-491d-8005-70d45bc15786",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100
+  },
+  {},
+  null,
+  {
+    "id": "5243bcf4-7026-4550-96bd-4f0d5764be6e",
+    "type": "KEROSENE",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "baefdec6-0488-4dd3-a873-d2da5310de01",
+    "type": "PETROL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "e00398c2-4a41-41fb-b89d-d6dfb48e87bc",
+    "type": "",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "144a33ac-0125-44c3-9a56-fbfa35b8645d",
+    "type": "   ",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "738bb5b9-8b66-4d1d-86fa-8bbef5e59229",
+    "type": "GAS OLINE",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "77310bcd-7b8b-464b-9abe-69ea7a1a5334",
+    "type": "DIESEL95",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "48d7b2e6-7917-4ef5-b574-ce5184b52407",
+    "type": 5,
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "1cc938ee-2964-4792-a4ae-d61392d9fa5d",
+    "type": [
+      "DIESEL"
+    ],
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "dd4a129d-6f1a-4ca5-89f5-05962c9ba46f",
+    "type": "KEROSENE",
+    "client": "PRIVATE",
+    "date": "2023-02-30",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "64ebfde0-37d1-498e-a258-2fc97295fe3f",
+    "type": "DIESEL",
+    "client": "GOVERNMENT",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "e1fc1e3c-ffde-4a8f-ac5e-1632962a0ac4",
+    "type": "DIESEL",
+    "client": "",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "b5926457-f591-4139-a139-c62233a03974",
+    "type": "DIESEL",
+    "client": "PRIVATE CLIENT",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "5aab3bdb-20a9-4723-a142-02f5c141139e",
+    "type": "DIESEL",
+    "client": "PRIV ATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "121e4404-30fc-41aa-8004-229fd50ca72a",
+    "type": "DIESEL",
+    "client": true,
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "5bc32bb7-ff9d-462d-87eb-f305a92b05d9",
+    "type": "DIESEL",
+    "client": "BUSINESS",
+    "date": "2024-03-10",
+    "volume": -5,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "d673ff9a-8d85-4717-8824-0dc1e60a39c7",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2023-02-29",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "e4db4e96-19c5-4af8-b38a-5cb8f4dcade9",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "1900-02-29",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "4905dd41-86e3-48c7-beeb-221c42c2b585",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "31/04/2024",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "3fa1a5bc-bce1-4653-bee2-54e57a08dde1",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-13-01",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "664b4b2d-d9d1-44af-ab3b-f39a034ba10b",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-00-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "7806f2bf-9ee7-41f5-9548-c8643c22872d",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "00/01/2024",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "f59e5b59-326f-4d95-b52a-d0b9ed03e325",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024/01/15",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "1b4b943e-d649-479e-83c6-1d4dfd7780c7",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "15-01-2024",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "7d935036-db6f-4d8d-be2a-efd4b14af30e",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "01/15/2024",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "f648270d-ec2d-45a2-a40e-750a2d79db49",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-1-5",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "69a783b9-f7af-4b6d-b71f-034e848be362",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "5/1/2024",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "c986feb1-ea42-4c81-8dd6-3eb51854aabb",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "24-01-15",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "f0534173-8d1a-4517-8229-206f32f6e58f",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-01-15T10:00:00",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "f2071357-0fa7-4f81-a2b5-7d34149306a9",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": " 2024-01-15 ",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "d4e778ec-0635-42de-9545-7c2baa099653",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "a94d9cc6-cacd-40eb-b5c8-19999423c940",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "yesterday",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "fdd5dbba-6e92-4df6-aab0-ba8f929515bb",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": 20240115,
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "28b9594c-2c38-4466-8c6a-caf7386b7df6",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-02-30",
+    "volume": "abc",
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "55b7b5be-187b-4131-985b-0dc483845cf2",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 0,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "e0d10083-e7ab-4920-8df0-9f9cb52d14ba",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": -0.01,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "9f4ffb94-e235-474a-8569-e49b66ff990d",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": -2000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "43781c46-784a-41a9-ac81-31beb6cb4bf5",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": -1,
+    "basePrice": 0.9
+  },
+  {
+    "id": "cf27fab1-5cf2-4a9e-991d-00449a920c0c",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": -0.01,
+    "basePrice": 0.9
+  },
+  {
+    "id": "9b9b2a98-8fd0-4c3c-902f-eae43177e95b",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": -0.5
+  },
+  {
+    "id": "e188dc26-ea6c-4ae5-9233-32a87b01b017",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": "5000",
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "19c0286b-5986-4d70-9133-76be944b1ff5",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": "100",
+    "basePrice": 0.9
+  },
+  {
+    "id": "48eba3af-366e-435c-b704-1d46fbbfb229",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": "0.90"
+  },
+  {
+    "id": "457097e8-7831-4043-a025-6c4a1da39841",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": "",
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "3d7402b4-7614-4190-bba7-39b87a760085",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": true,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "b4fc903b-8d5a-4e8f-9b88-dcfe01e2b4a2",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": [
+      0.9
+    ]
+  },
+  {
+    "id": "83c423f9-49f0-4a47-b459-8d4ff4461f52",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": {
+      "km": 10
+    },
+    "basePrice": 0.9
+  },
+  {
+    "id": "e4980fcd-5716-4617-a0bf-bf470209b624",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": -10,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "e4980fcd-5716-4617-a0bf-bf470209b624",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "3e95811e-2c9f-4611-b105-e4230ff89336",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "3e95811e-2c9f-4611-b105-e4230ff89336",
+    "type": "PETROL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "3e95811e-2c9f-4611-b105-e4230ff89336",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-02-30",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "83979aca-22a6-49be-adc4-92b84393b953",
+    "type": null,
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "83979aca-22a6-49be-adc4-92b84393b953",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
+  },
+  {
+    "id": "c47c3701-232f-410f-a281-5e5798c5c979",
+    "type": "DIESEL",
+    "client": "PRIVATE",
+    "date": "2024-03-10",
+    "volume": 3000,
+    "distance": 100,
+    "basePrice": 0.9
   }
 ]

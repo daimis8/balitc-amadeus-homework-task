@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
-    "big.js": "^7.0.1"
+    "big.js": "^7.0.1",
+    "luxon": "^3.7.2"
   }
 }

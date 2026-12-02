@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { AUTHOR, OUTPUTDIR } from "../config.js";
 
 export function readJson(fileName) {
   try {
@@ -11,4 +12,16 @@ export function readJson(fileName) {
   }
 }
 
-export function writeCSV(fileName) {}
+export function writeCsv(fileName, header, data) {
+  const outputDirPath = path.resolve(process.cwd(), OUTPUTDIR);
+  if (!fs.existsSync(outputDirPath)) {
+    fs.mkdirSync(outputDirPath, { recursive: true });
+  }
+  const lines = [AUTHOR, header.join(","), ...data.map((row) => row.join(","))];
+
+  fs.writeFileSync(
+    path.join(outputDirPath, fileName),
+    lines.join("\n") + "\n",
+    "utf-8",
+  );
+}
