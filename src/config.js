@@ -1,4 +1,3 @@
-export const shipmentsFileName = "shipments.json";
 export const OUTPUTDIR = "output";
 export const INPUT_FILES = Object({
   shipments: "shipments.json",
@@ -45,3 +44,5 @@ export const PRICE_HEADER = [
   "TotalTax",
   "GrandTotal",
 ];
+
+export const BONUS1_HEADER = ["ShipmentCount", "MostExpensiveID", "TotalVAT"];

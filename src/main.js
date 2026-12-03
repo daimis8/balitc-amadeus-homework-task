@@ -6,13 +6,14 @@ import {
   OUTPUT_FILES,
   DEFAULT_RATES,
   PRICE_HEADER,
-  shipmentsFileName,
+  INPUT_FILES,
+  BONUS1_HEADER,
 } from "./config.js";
 import { formatMoney } from "./money.js";
-import { closeInput } from "./io/prompt.js";
-import { validateUserInput } from "./io/prompt.js";
+import { askDate, closeInput, validateUserInput } from "./io/prompt.js";
+import { calculateDataBetweenDates } from "./dateRange.js";
 
-const shipments = readJson(shipmentsFileName);
+const shipments = readJson(INPUT_FILES.shipments);
 const seenIds = new Set();
 const errors = [];
 const validShipments = [];
@@ -56,7 +57,6 @@ const userGivenVat = await validateUserInput(
 const userGivenExcise = await validateUserInput(
   "Enter custom Excise rate for Gasoline:",
 );
-closeInput();
 
 const userGivenRates = {
   ...DEFAULT_RATES,
@@ -73,6 +73,7 @@ const userGivenRates = {
 
 const task2Results = validShipments.map((s) => ({
   id: s.id,
+  date: s.date,
   ...priceDelivery(s, userGivenRates),
 }));
 
@@ -87,3 +88,26 @@ writeCsv(
     formatMoney(r.grandTotal),
   ]),
 );
+
+const userGivenStartDate = await askDate(
+  "Start date(YYYY-MM-DD or DD/MM/YYYY):",
+);
+const userGivenEndDate = await askDate(
+  "End date(YYYY-MM-DD or DD/MM/YYYY):",
+  userGivenStartDate,
+);
+closeInput();
+
+const bonus1Results = calculateDataBetweenDates(
+  userGivenStartDate,
+  userGivenEndDate,
+  task2Results,
+);
+
+writeCsv(OUTPUT_FILES.bonus1FileName, BONUS1_HEADER, [
+  [
+    bonus1Results.countOfDeliveries,
+    bonus1Results.mostExpensiveId,
+    bonus1Results.totalVAT,
+  ],
+]);

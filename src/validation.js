@@ -100,7 +100,7 @@ export function validateShipment(shipment, seenIds) {
   };
 }
 
-function parseDate(rawDate) {
+export function parseDate(rawDate) {
   if (typeof rawDate !== "string") return null;
   for (const format of DATE_FORMATS) {
     const date = DateTime.fromFormat(rawDate, format);
