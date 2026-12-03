@@ -1,18 +1,18 @@
 export const OUTPUTDIR = "output";
-export const INPUT_FILES = Object({
+export const INPUT_FILES = {
   shipments: "shipments.json",
   payments: "payments.json",
-});
-export const OUTPUT_FILES = Object({
+};
+export const OUTPUT_FILES = {
   task1FileName: "task1.csv",
   task2FileName: "task2.csv",
   bonus1FileName: "bonus1.csv",
   bonus2FileName: "bonus2.csv",
-});
+};
 export const ERROR_FILE = "errors.csv";
 export const AUTHOR = "Daimonas_Jocys";
 
-export const DEFAULT_RATES = Object({
+export const DEFAULT_RATES = {
   deliveryPricePerKm: "1.80",
   smallLoad: {
     belowLitres: "1000",
@@ -33,7 +33,7 @@ export const DEFAULT_RATES = Object({
     privateFrom: "0.23",
     changeDate: "2024-01-01",
   },
-});
+};
 
 export const DATE_FORMATS = ["yyyy-MM-dd", "dd/MM/yyyy"];
 

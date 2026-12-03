@@ -1,4 +1,3 @@
-import { formatMoney } from "./money.js";
 import Big from "big.js";
 
 export function calculateDataBetweenDates(startDate, endDate, results) {
@@ -17,6 +16,6 @@ export function calculateDataBetweenDates(startDate, endDate, results) {
   return {
     countOfDeliveries: inRange.length,
     mostExpensiveId: mostExpensive ? mostExpensive.id : "N/A",
-    totalVAT: formatMoney(totalVAT),
+    totalVAT: totalVAT,
   };
 }

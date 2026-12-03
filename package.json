@@ -2,7 +2,10 @@
   "name": "baltic_amadeus_homework_task",
   "version": "1.0.0",
   "description": "",
-  "main": "main.js",
+  "engines": {
+    "node": ">=18 "
+  },
+  "main": "src/main.js",
   "scripts": {
     "start": "node ./src/main.js"
   },

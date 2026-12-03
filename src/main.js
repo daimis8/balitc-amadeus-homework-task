@@ -14,6 +14,10 @@ import { askDate, closeInput, validateUserInput } from "./io/prompt.js";
 import { calculateDataBetweenDates } from "./dateRange.js";
 
 const shipments = readJson(INPUT_FILES.shipments);
+if (!Array.isArray(shipments)) {
+  console.error("shipments.json must contain a JSON array");
+  process.exit(1);
+}
 const seenIds = new Set();
 const errors = [];
 const validShipments = [];
@@ -108,6 +112,6 @@ writeCsv(OUTPUT_FILES.bonus1FileName, BONUS1_HEADER, [
   [
     bonus1Results.countOfDeliveries,
     bonus1Results.mostExpensiveId,
-    bonus1Results.totalVAT,
+    formatMoney(bonus1Results.totalVAT),
   ],
 ]);
