@@ -37,3 +37,11 @@ export const DEFAULT_RATES = Object({
 });
 
 export const DATE_FORMATS = ["yyyy-MM-dd", "dd/MM/yyyy"];
+
+export const PRICE_HEADER = [
+  "ShipmentID",
+  "NetFuelPrice",
+  "LogisticsCost",
+  "TotalTax",
+  "GrandTotal",
+];
